@@ -17,14 +17,14 @@ require_once("./src/utils/SimpleLogger.php");
 /* Cargando persistencia */
 require_once(__DIR__ . "/persistence/MyConeccion.php");
 
-/* Cargando entidades */
-require_once("./src/persistence/entity/Degree.php");
+/* Cargando modelos */
+require_once("./src/model/Videogame.php");
 require_once("./src/persistence/entity/User.php");
 // require_once("./src/persistence/entity/Student.php");
 
 /* Cargando repositorios */
 require_once("./src/persistence/repository/Repository.php");
-require_once("./src/persistence/repository/RepositoryDegree.php");
+require_once("./src/repository/RepositoryVideogame.php");
 require_once("./src/persistence/repository/RepositoryUser.php");
 // require_once("./src/persistence/repository/RepositoryStudent.php");
 
