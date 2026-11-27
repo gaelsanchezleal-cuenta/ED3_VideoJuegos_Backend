@@ -1,102 +1,326 @@
-/* ==========================================================================
-   Estilos Personalizados - UPEMOR (style.css)
-   ========================================================================== */
-
 :root {
-    --upemor-green: #006837;
-    --upemor-dark-green: #004d28;
-    --upemor-gold: #0739ff;
-    --upemor-light-gray: #f8f9fa;
-    --upemor-dark-gray: #212529;
+    --game-ink: #17192b;
+    --game-muted: #72778d;
+    --game-surface: #ffffff;
+    --game-canvas: #f4f5fb;
+    --game-primary: #6554e8;
+    --game-primary-dark: #4a3ac4;
+    --game-accent: #45ddc5;
+    --game-border: #e6e8f1;
+    --game-shadow: 0 1rem 2.5rem rgba(27, 31, 65, 0.08);
+}
+
+html {
+    scroll-behavior: smooth;
 }
 
 body {
-    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
-    color: #333333;
-    background-color: #ffffff;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    color: var(--game-ink);
+    background: var(--game-canvas);
+    font-family: Inter, "Segoe UI", system-ui, -apple-system, sans-serif;
     line-height: 1.6;
 }
 
-/* Personalización de colores Institucionales */
-.bg-primary {
-    background-color: var(--upemor-green) !important;
+main {
+    flex: 1;
 }
 
-.text-primary {
-    color: var(--upemor-green) !important;
+a {
+    text-underline-offset: 0.18em;
+}
+
+.site-header {
+    color: #fff;
+    background: linear-gradient(110deg, #121528, #24284b);
+}
+
+.site-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.9rem;
+    color: #fff;
+}
+
+.site-brand:hover {
+    color: var(--game-accent);
+}
+
+.site-brand-icon,
+.feature-icon {
+    display: inline-grid;
+    place-items: center;
+    flex: 0 0 auto;
+    color: #14172a;
+    background: var(--game-accent);
+}
+
+.site-brand-icon {
+    width: 2.8rem;
+    height: 2.8rem;
+    border-radius: 0.9rem;
+    font-size: 1.35rem;
+}
+
+.site-brand-title,
+.site-brand-subtitle {
+    display: block;
+}
+
+.site-brand-title {
+    font-weight: 750;
+    line-height: 1.3;
+}
+
+.site-brand-subtitle {
+    color: #b6bad0;
+    font-size: 0.78rem;
+}
+
+.site-nav {
+    background: #1b1e36;
+    box-shadow: 0 0.35rem 1rem rgba(15, 17, 34, 0.14);
+}
+
+.site-nav .navbar-brand,
+.site-nav .nav-link {
+    color: #d6d8e6;
+}
+
+.site-nav .nav-link {
+    padding: 0.7rem 0.9rem;
+    border-radius: 0.6rem;
+}
+
+.site-nav .nav-link:hover,
+.site-nav .nav-link.active {
+    color: #fff;
+    background: rgba(101, 84, 232, 0.32);
+}
+
+.site-nav .navbar-toggler {
+    border-color: rgba(255, 255, 255, 0.35);
+}
+
+.home-hero,
+.page-hero {
+    color: #fff;
+    background:
+        radial-gradient(ellipse at 85% 15%, rgba(69, 221, 197, 0.2), transparent 30%),
+        linear-gradient(120deg, #17192f 0%, #27284e 58%, #38316f 100%);
+}
+
+.home-hero {
+    overflow: hidden;
+}
+
+.eyebrow {
+    color: var(--game-primary);
+    font-size: 0.78rem;
+    font-weight: 800;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+.home-hero .eyebrow,
+.page-hero .eyebrow {
+    color: var(--game-accent);
+}
+
+.text-accent {
+    color: var(--game-accent);
+}
+
+.btn-accent {
+    color: #101528;
+    background: var(--game-accent);
+    border-color: var(--game-accent);
+    font-weight: 700;
+}
+
+.btn-accent:hover,
+.btn-accent:focus {
+    color: #101528;
+    background: #6de8d4;
+    border-color: #6de8d4;
+}
+
+.hero-feature {
+    background: rgba(20, 23, 45, 0.78);
+    border: 1px solid rgba(255, 255, 255, 0.13) !important;
+    border-radius: 1.25rem;
+    backdrop-filter: blur(0.75rem);
+}
+
+.feature-icon {
+    width: 4rem;
+    height: 4rem;
+    border-radius: 1.1rem;
+    font-size: 1.8rem;
+}
+
+.project-card,
+.category-card,
+.game-card,
+.form-panel,
+.inventory-table-wrap,
+.empty-state {
+    background: var(--game-surface);
+    border: 1px solid var(--game-border);
+    border-radius: 1rem;
+    box-shadow: var(--game-shadow);
+}
+
+.project-details > div + div {
+    margin-top: 1.1rem;
+}
+
+.project-details dt {
+    color: var(--game-muted);
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+}
+
+.project-details dd {
+    margin: 0.2rem 0 0;
+    font-weight: 600;
+}
+
+.category-card,
+.game-card {
+    overflow: hidden;
+    transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+.category-card:hover,
+.game-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 1.2rem 2.8rem rgba(27, 31, 65, 0.13);
+}
+
+.category-icon {
+    display: inline-grid;
+    place-items: center;
+    width: 3.2rem;
+    height: 3.2rem;
+    color: var(--game-primary);
+    background: #efedff;
+    border-radius: 1rem;
+    font-size: 1.35rem;
+}
+
+.notice-panel {
+    background: #fff;
+    border: 1px solid var(--game-border);
+    border-left: 0.35rem solid var(--game-primary);
+    border-radius: 0.9rem;
+}
+
+.search-control {
+    width: min(100%, 28rem);
+}
+
+.search-control .input-group-text {
+    color: var(--game-primary);
+    background: #fff;
+}
+
+.game-card-art {
+    display: grid;
+    place-items: center;
+    min-height: 8.5rem;
+    color: rgba(255, 255, 255, 0.92);
+    background:
+        radial-gradient(circle at 75% 20%, rgba(69, 221, 197, 0.6), transparent 22%),
+        linear-gradient(135deg, #6554e8, #292448);
+    font-size: 2.7rem;
+}
+
+.platform-badge {
+    color: #4a3ac4;
+    background: #efedff;
+}
+
+.game-price {
+    color: var(--game-primary-dark);
+    font-size: 1.25rem;
+}
+
+.inventory-table-wrap {
+    overflow: hidden;
+}
+
+.inventory-table-wrap .table {
+    min-width: 760px;
+}
+
+.inventory-table-wrap thead th {
+    color: #555b72;
+    background: #f7f7fc;
+    border-bottom-color: var(--game-border);
+    font-size: 0.78rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+}
+
+.inventory-table-wrap td,
+.inventory-table-wrap th {
+    padding: 1rem;
+}
+
+.form-panel {
+    max-width: 52rem;
+    padding: clamp(1.25rem, 4vw, 2.5rem);
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--game-primary);
+    box-shadow: 0 0 0 0.2rem rgba(101, 84, 232, 0.16);
 }
 
 .btn-primary {
-    background-color: var(--upemor-green);
-    border-color: var(--upemor-green);
+    --bs-btn-bg: var(--game-primary);
+    --bs-btn-border-color: var(--game-primary);
+    --bs-btn-hover-bg: var(--game-primary-dark);
+    --bs-btn-hover-border-color: var(--game-primary-dark);
+    --bs-btn-active-bg: var(--game-primary-dark);
+    --bs-btn-active-border-color: var(--game-primary-dark);
 }
 
-.btn-primary:hover, 
-.btn-primary:focus {
-    background-color: var(--upemor-dark-green);
-    border-color: var(--upemor-dark-green);
+.site-footer {
+    color: #d6d8e6;
+    background: #17192b;
 }
 
-.btn-outline-primary {
-    color: var(--upemor-green);
-    border-color: var(--upemor-green);
+.site-footer a {
+    color: var(--game-accent);
 }
 
-.btn-outline-primary:hover {
-    background-color: var(--upemor-green);
-    border-color: var(--upemor-green);
-    color: #ffffff;
+@media (max-width: 575.98px) {
+    .site-brand-title {
+        max-width: 15rem;
+        font-size: 0.9rem;
+    }
+
+    .site-brand-subtitle {
+        font-size: 0.68rem;
+    }
+
+    .site-header nav {
+        margin-left: 3.7rem;
+    }
 }
 
-/* Logotipo */
-.logo-img {
-    transition: transform 0.3s ease;
-}
-
-.logo-img:hover {
-    transform: scale(1.05);
-}
-
-.hover-light:hover {
-    color: #ffffff !important;
-    text-decoration: underline;
-}
-
-.hover-warning:hover {
-    color: var(--upemor-gold) !important;
-}
-
-/* Sección Hero */
-.hero-section {
-    background: linear-gradient(135deg, var(--upemor-green) 0%, #003319 100%);
-    box-shadow: inset 0 -10px 20px rgba(0, 0, 0, 0.15);
-}
-
-.hero-bg-overlay {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background: radial-gradient(circle, rgba(255, 255, 255, 0.05) 0%, rgba(0, 0, 0, 0.3) 100%);
-    pointer-events: none;
-}
-
-/* Efectos Hover */
-.hover-lift {
-    transition: transform 0.25s ease, box-shadow 0.25s ease;
-}
-
-.hover-lift:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.12) !important;
-}
-
-.hover-primary:hover {
-    color: var(--upemor-green) !important;
-}
-
-/* Clases Útiles */
-.display-none {
-    display: none !important;
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+    }
 }

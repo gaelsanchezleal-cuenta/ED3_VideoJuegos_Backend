@@ -1,24 +1,26 @@
 <?php
-$base = $base ?? "/PU/PU";
+$base = $base ?? rtrim(dirname($_SERVER['SCRIPT_NAME']), '/');
 ?>
-<!-- Cabecera Principal -->
-<header class="bg-dark text-white py-3 border-bottom border-warning border-3">
-    <div class="container d-flex flex-wrap justify-content-between align-items-center">
-        <div class="d-flex align-items-center gap-3">
-            <img src="<?=$base?>/resources/images/logo.jpeg" alt="Logotipo oficial UPEMOR" class="logo-upemor" width="50">
-            <h1 class="h4 mb-0 fw-bold text-light">Universidad Politécnica del Estado de Morelos</h1>
-        </div>
-        <nav aria-label="Portales institucionales">
-            <ul class="nav align-items-center gap-2">
-                <?php if (empty($_SESSION)) { ?>
-                    <li class="nav-item"><a href="<?=$base?>/user/login" class="btn btn-sm btn-outline-warning ms-2"><i class="fa-solid fa-right-to-bracket me-1"></i>Iniciar sesión</a></li>
-                <?php } else {
-                    $username = $_SESSION["userName"] ?? "";
-                    $useremail = $_SESSION["userEmail"] ?? "";
-                ?>
-                    <li class="nav-item"><a href="<?=$base?>/user/logout" class="btn btn-sm btn-outline-light ms-2"><i class="fa-solid fa-right-from-bracket me-1"></i><?=$username?> | Logout</a></li>
-                <?php } ?>
-            </ul>
+<header class="site-header">
+    <div class="container d-flex flex-wrap justify-content-between align-items-center gap-3 py-3">
+        <a class="site-brand text-decoration-none" href="<?= $base ?>/">
+            <span class="site-brand-icon" aria-hidden="true"><i class="fa-solid fa-gamepad"></i></span>
+            <span>
+                <span class="site-brand-title">ED3_VideoJuegos — Sistema de Inventario</span>
+                <span class="site-brand-subtitle">Universidad Politécnica del Estado de Morelos</span>
+            </span>
+        </a>
+        <nav aria-label="Cuenta de usuario">
+            <?php if (empty($_SESSION["login"])): ?>
+                <a class="btn btn-outline-light btn-sm" href="<?= $base ?>/login">
+                    <i class="fa-solid fa-right-to-bracket me-1" aria-hidden="true"></i>Iniciar sesión
+                </a>
+            <?php else: ?>
+                <span class="text-white-50 me-2"><?= htmlspecialchars((string)($_SESSION["userName"] ?? ""), ENT_QUOTES, 'UTF-8') ?></span>
+                <a class="btn btn-outline-light btn-sm" href="<?= $base ?>/logout">
+                    <i class="fa-solid fa-right-from-bracket me-1" aria-hidden="true"></i>Cerrar sesión
+                </a>
+            <?php endif; ?>
         </nav>
     </div>
 </header>
