@@ -2,6 +2,7 @@
 $errors = $errors ?? [];
 $objVideogame = $objVideogame ?? new Videogame();
 $titleDlg = $titleDlg ?? "Videojuego";
+$submitRoute = $objVideogame->getId() > 0 ? "edit" : "new";
 ?>
 <section class="page-hero py-5" aria-labelledby="videogame-form-title">
     <div class="container">
@@ -25,7 +26,7 @@ $titleDlg = $titleDlg ?? "Videojuego";
                 </div>
             <?php endif; ?>
 
-            <form method="post" action="<?= $base ?>/inventario/new">
+            <form method="post" action="<?= $base ?>/inventario/<?= $submitRoute ?>">
                 <input type="hidden" name="id" value="<?= (int)$objVideogame->getId() ?>">
                 <div class="row g-3">
                     <div class="col-12">

@@ -66,7 +66,7 @@ $errors = $errors ?? [];
                                                 <span class="visually-hidden">Editar</span>
                                             </button>
                                         </form>
-                                        <form method="post" action="<?= $base ?>/inventario/delete" onsubmit="return confirm('¿Eliminar este videojuego del inventario?');">
+                                        <form method="post" action="<?= $base ?>/inventario/delete" onsubmit="return confirm('¿Estás seguro de eliminar este videojuego?');">
                                             <input type="hidden" name="id" value="<?= (int)$videogame->getId() ?>">
                                             <button class="btn btn-sm btn-outline-danger" type="submit" aria-label="Eliminar <?= htmlspecialchars((string)$videogame->getTitle(), ENT_QUOTES, 'UTF-8') ?>">
                                                 <i class="fa-solid fa-trash" aria-hidden="true"></i>

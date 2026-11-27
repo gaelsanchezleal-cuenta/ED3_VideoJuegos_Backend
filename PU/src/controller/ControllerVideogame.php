@@ -2,6 +2,7 @@
 class ControllerVideogame extends Controller
 {
     private static ?ControllerVideogame $instance = null;
+    private RepositoryVideogame $videogameRepository;
 
     public static function getInstance(): self
     {
@@ -13,7 +14,18 @@ class ControllerVideogame extends Controller
 
     public function __construct()
     {
-        $this->repository = new RepositoryVideogame();
+        $this->videogameRepository = new RepositoryVideogame();
+        $this->repository = $this->videogameRepository;
+    }
+
+    private function redirect(string $url): void
+    {
+        if (!headers_sent()) {
+            header("Location: {$url}");
+            exit();
+        }
+        echo "<script>window.location.href = '{$url}';</script>";
+        exit();
     }
 
     protected function validate($object): bool
@@ -74,12 +86,15 @@ class ControllerVideogame extends Controller
         try {
             if (!empty($_POST)) {
                 $this->populateFromPost($objVideogame);
-                if (!$this->save($objVideogame)) {
+                if ($objVideogame->getId() !== 0) {
+                    throw new Exception("Un videojuego nuevo debe tener id 0");
+                }
+                $this->validate($objVideogame);
+                if (!$this->videogameRepository->create($objVideogame)) {
                     throw new Exception("No se pudo guardar el videojuego");
                 }
                 $base = rtrim(dirname($_SERVER['SCRIPT_NAME']), '/');
-                header("Location: {$base}/inventario/main");
-                exit();
+                $this->redirect("{$base}/inventario/main");
             }
         } catch (Exception $ex) {
             $errors[] = $ex->getMessage();
@@ -98,12 +113,12 @@ class ControllerVideogame extends Controller
         try {
             if (array_key_exists("title", $_POST)) {
                 $this->populateFromPost($objVideogame);
-                if (!$this->save($objVideogame)) {
+                $this->validate($objVideogame);
+                if (!$this->videogameRepository->update($objVideogame)) {
                     throw new Exception("No se pudo actualizar el videojuego");
                 }
                 $base = rtrim(dirname($_SERVER['SCRIPT_NAME']), '/');
-                header("Location: {$base}/inventario/main");
-                exit();
+                $this->redirect("{$base}/inventario/main");
             }
 
             if (isset($_POST["id"])) {
@@ -111,7 +126,10 @@ class ControllerVideogame extends Controller
                 if ($id === false || $id < 0) {
                     throw new Exception("El id debe ser un entero no negativo");
                 }
-                $objVideogame = $this->getRepository()->getById($id);
+                $objVideogame = $this->videogameRepository->findById($id);
+                if ($objVideogame === null) {
+                    throw new Exception("No se encontró el videojuego solicitado");
+                }
             }
         } catch (Exception $ex) {
             $errors[] = $ex->getMessage();
@@ -134,8 +152,7 @@ class ControllerVideogame extends Controller
                 throw new Exception("No se pudo eliminar el videojuego");
             }
             $base = rtrim(dirname($_SERVER['SCRIPT_NAME']), '/');
-            header("Location: {$base}/inventario/main");
-            exit();
+            $this->redirect("{$base}/inventario/main");
         } catch (Exception $ex) {
             $errors[] = $ex->getMessage();
         }

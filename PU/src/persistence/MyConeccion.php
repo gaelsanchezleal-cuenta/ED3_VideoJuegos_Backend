@@ -28,7 +28,7 @@ class MyConeccion
         string $host = "localhost",
         string $user = "root",
         string $password = "",
-        string $database = "ProyectoUpemor",
+        string $database = "ed3_videojuegos",
         int $port = 3306
     ) {
         $this->host = $host;

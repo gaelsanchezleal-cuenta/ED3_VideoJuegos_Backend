@@ -16,6 +16,16 @@ class ControllerUser extends Controller
         $this->repository = new RepositoryUser();
     }
 
+    private function redirect(string $url): void
+    {
+        if (!headers_sent()) {
+            header("Location: {$url}");
+            exit();
+        }
+        echo "<script>window.location.href = '{$url}';</script>";
+        exit();
+    }
+
     protected function validate($object): bool
     {
         if ($object->getId() < 0) throw new Exception("El id no puede ser negativo");
@@ -63,8 +73,7 @@ class ControllerUser extends Controller
                 }
 
                 $this->repository->save($objUser);
-                header("Location: ./main");
-                exit();
+                $this->redirect("./main");
             }
         } catch (Exception $ex) {
             $errors[] = $ex->getMessage();
@@ -100,8 +109,7 @@ class ControllerUser extends Controller
         } catch (Exception $ex) {
             $errors[] = $ex->getMessage();
         }
-        header("Location: ./main");
-        exit();
+        $this->redirect("./main");
     }
 
     public function login(): void
@@ -132,8 +140,7 @@ class ControllerUser extends Controller
                 $_SESSION["login"] = 1;
 
                 $base = rtrim(dirname($_SERVER['SCRIPT_NAME']), '/');
-                header("Location: {$base}/");
-                exit();
+                $this->redirect("{$base}/");
             }
         } catch (Exception $ex) {
             $errors[] = $ex->getMessage();
@@ -147,9 +154,10 @@ class ControllerUser extends Controller
         if (session_status() === PHP_SESSION_NONE) {
             session_start();
         }
+        $_SESSION = [];
         session_destroy();
+
         $base = rtrim(dirname($_SERVER['SCRIPT_NAME']), '/');
-        header("Location: {$base}/");
-        exit();
+        $this->redirect("{$base}/");
     }
 }

@@ -19,6 +19,9 @@ class FrontController
 
         switch ($route) {
             case "/":
+            case "/portada":
+                include_once("./view/static/portada.php");
+                break;
             case "/inicio":
             case "/catalogo":
                 ControllerVideogame::getInstance()->catalog();

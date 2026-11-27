@@ -17,8 +17,12 @@ $relativePath = "/" . trim($relativePath, "/");
         <div class="collapse navbar-collapse" id="navbarMain">
             <ul class="navbar-nav me-auto mb-2 mb-lg-0 w-100 gap-lg-2 fw-semibold">
                 <li class="nav-item">
-                    <a class="nav-link <?= in_array($relativePath, ["/", "/inicio", "/catalogo"], true) ? 'active' : '' ?>"
-                        href="<?= $base ?>/"><i class="fa-solid fa-gamepad me-1" aria-hidden="true"></i>Catálogo</a>
+                    <a class="nav-link <?= in_array($relativePath, ["/", "/portada"], true) ? 'active' : '' ?>"
+                        href="<?= $base ?>/"><i class="fa-solid fa-house me-1" aria-hidden="true"></i>Portada</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link <?= in_array($relativePath, ["/catalogo", "/inicio"], true) ? 'active' : '' ?>"
+                        href="<?= $base ?>/catalogo"><i class="fa-solid fa-gamepad me-1" aria-hidden="true"></i>Catálogo</a>
                 </li>
                 <li class="nav-item">
                     <a class="nav-link <?= $relativePath === "/lanzamientos" ? 'active' : '' ?>"
