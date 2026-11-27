@@ -7,6 +7,19 @@ abstract class Controller
 {
     protected ?Repository $repository; // <-- Falta este punto y coma
 
+    protected function requireAuth(): void
+    {
+        if (session_status() === PHP_SESSION_NONE) {
+            session_start();
+        }
+
+        if (empty($_SESSION["login"])) {
+            $base = rtrim(dirname($_SERVER['SCRIPT_NAME']), '/');
+            header("Location: {$base}/login");
+            exit();
+        }
+    }
+
     public function getRepository(): Repository
     {
         return $this->repository;

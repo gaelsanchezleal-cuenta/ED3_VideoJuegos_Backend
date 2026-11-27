@@ -30,7 +30,7 @@ require_once("./src/persistence/repository/RepositoryUser.php");
 
 /* Cargando controladores */
 require_once("./src/controller/Controller.php");
-require_once("./src/controller/ControllerDegree.php");
+require_once("./src/controller/ControllerVideogame.php");
 require_once("./src/controller/ControllerUser.php");
 // require_once("./src/controller/ControllerStudent.php");
 

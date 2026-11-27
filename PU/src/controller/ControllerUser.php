@@ -28,6 +28,7 @@ class ControllerUser extends Controller
 
     public function main(): void
     {
+        $this->requireAuth();
         $listUser = [];
         $errors = [];
         try {
@@ -40,6 +41,7 @@ class ControllerUser extends Controller
 
     public function new(): void
     {
+        $this->requireAuth();
         $titleDlg = "Agregar informacion de usuario";
         $tipoPassword = "password";
         $objUser = new User();
@@ -72,6 +74,7 @@ class ControllerUser extends Controller
 
     public function edit(): void
     {
+        $this->requireAuth();
         $titleDlg = "Editar informacion de usuario";
         $tipoPassword = "hidden";
         $objUser = new User();
@@ -88,6 +91,7 @@ class ControllerUser extends Controller
 
     public function delete(): void
     {
+        $this->requireAuth();
         $errors = [];
         try {
             if (!empty($_POST)) {
@@ -127,7 +131,8 @@ class ControllerUser extends Controller
                 $_SESSION["userEmail"] = $user->getEmail();
                 $_SESSION["login"] = 1;
 
-                header("Location: /PU/PU/");
+                $base = rtrim(dirname($_SERVER['SCRIPT_NAME']), '/');
+                header("Location: {$base}/");
                 exit();
             }
         } catch (Exception $ex) {
@@ -143,7 +148,8 @@ class ControllerUser extends Controller
             session_start();
         }
         session_destroy();
-        header("Location: /PU/PU/");
+        $base = rtrim(dirname($_SERVER['SCRIPT_NAME']), '/');
+        header("Location: {$base}/");
         exit();
     }
 }
