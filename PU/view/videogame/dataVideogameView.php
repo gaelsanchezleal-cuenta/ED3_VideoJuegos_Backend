@@ -44,7 +44,7 @@ $submitRoute = $objVideogame->getId() > 0 ? "edit" : "new";
                         <label class="form-label fw-semibold" for="platform">Plataforma</label>
                         <input
                             class="form-control"
-                            id="platform"
+                                id="platform"
                             name="platform"
                             type="text"
                             maxlength="100"
