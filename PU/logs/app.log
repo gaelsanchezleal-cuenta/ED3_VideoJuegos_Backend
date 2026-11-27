@@ -1,0 +1,1507 @@
+[2026-11-11 21:17:45] [INFO] Se ha creado el logger con exito
+[2026-11-11 21:17:45] [INFO] Se ha creado el logger con exito
+[2026-11-11 21:17:45] [INFO] Se ha creado el logger con exito
+[2026-11-11 21:23:05] [INFO] Se ha creado el logger con exito
+[2026-11-11 21:23:05] [INFO] Se ha creado el logger con exito
+[2026-11-11 21:23:05] [INFO] Se ha creado el logger con exito
+[2026-11-11 21:23:15] [INFO] Se ha creado el logger con exito
+[2026-11-11 21:23:15] [INFO] Se ha creado el logger con exito
+[2026-11-11 21:23:15] [INFO] Se ha creado el logger con exito
+[2026-11-11 21:23:17] [INFO] Se ha creado el logger con exito
+[2026-11-11 21:23:17] [INFO] Se ha creado el logger con exito
+[2026-11-11 21:23:17] [INFO] Se ha creado el logger con exito
+[2026-11-11 22:41:16] [INFO] Se ha creado el logger con exito
+[2026-11-11 22:41:16] [INFO] Se ha creado el logger con exito
+[2026-11-11 22:41:16] [INFO] Se ha creado el logger con exito
+[2026-11-18 19:43:42] [INFO] Se ha creado el logger con exito
+[2026-11-18 19:43:43] [INFO] Se ha creado el logger con exito
+[2026-11-18 19:43:43] [INFO] Se ha creado el logger con exito
+[2026-11-18 20:24:26] [INFO] Se ha creado el logger con éxito
+[2026-11-18 20:24:26] [INFO] Se ha creado con exito
+[2026-11-18 20:26:34] [INFO] Se ha creado el logger con éxito
+[2026-11-18 20:26:34] [INFO] Se ha creado con exito
+[2026-11-18 20:26:36] [INFO] Se ha creado el logger con éxito
+[2026-11-18 20:26:36] [INFO] Se ha creado con exito
+[2026-11-18 20:36:14] [INFO] Se ha creado el logger con éxito
+[2026-11-18 20:36:14] [INFO] Se ha creado con exito
+[2026-11-18 20:38:38] [INFO] Se ha creado el logger con éxito
+[2026-11-18 20:38:38] [INFO] Se ha creado con exito
+[2026-11-18 20:41:59] [INFO] Se ha creado el logger con éxito
+[2026-11-18 20:41:59] [INFO] Se ha creado con exito
+[2026-11-18 20:42:01] [INFO] Se ha creado el logger con éxito
+[2026-11-18 20:42:01] [INFO] Se ha creado con exito
+[2026-11-18 20:42:04] [INFO] Se ha creado el logger con éxito
+[2026-11-18 20:42:04] [INFO] Se ha creado con exito
+[2026-11-18 20:45:44] [INFO] Se ha creado el logger con éxito
+[2026-11-18 20:45:44] [INFO] Se ha creado con exito
+[2026-11-18 20:52:51] [INFO] Se ha creado el logger con éxito
+[2026-11-18 20:52:51] [INFO] Se ha creado con exito
+[2026-11-18 21:01:16] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:01:16] [INFO] Se ha creado con exito
+[2026-11-18 21:01:16] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:01:16] [ERROR] Se ha generado un error al realizar la conexión con exito {"error":"SQLSTATE[HY000] [1045] Access denied for user 'ani'@'localhost' (using password: YES)","clase":"MyConeccion"}
+[2026-11-18 21:02:44] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:02:44] [INFO] Se ha creado con exito
+[2026-11-18 21:02:44] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:02:44] [ERROR] Se ha generado un error al realizar la conexión con exito {"error":"SQLSTATE[HY000] [1045] Access denied for user 'cris'@'localhost' (using password: YES)","clase":"MyConeccion"}
+[2026-11-18 21:02:46] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:02:46] [INFO] Se ha creado con exito
+[2026-11-18 21:02:46] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:02:46] [ERROR] Se ha generado un error al realizar la conexión con exito {"error":"SQLSTATE[HY000] [1045] Access denied for user 'cris'@'localhost' (using password: YES)","clase":"MyConeccion"}
+[2026-11-18 21:03:43] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:03:43] [INFO] Se ha creado con exito
+[2026-11-18 21:03:43] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:03:44] [ERROR] Se ha generado un error al realizar la conexión con exito {"error":"SQLSTATE[HY000] [1045] Access denied for user 'cris'@'localhost' (using password: YES)","clase":"MyConeccion"}
+[2026-11-18 21:06:10] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:06:10] [INFO] Se ha creado con exito
+[2026-11-18 21:06:10] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:06:10] [ERROR] Se ha generado un error al realizar la conexión con exito {"error":"SQLSTATE[HY000] [1045] Access denied for user 'cris'@'localhost' (using password: YES)","clase":"MyConeccion"}
+[2026-11-18 21:06:11] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:06:11] [INFO] Se ha creado con exito
+[2026-11-18 21:06:11] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:06:11] [ERROR] Se ha generado un error al realizar la conexión con exito {"error":"SQLSTATE[HY000] [1045] Access denied for user 'cris'@'localhost' (using password: YES)","clase":"MyConeccion"}
+[2026-11-18 21:08:49] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:08:49] [INFO] Se ha creado con exito
+[2026-11-18 21:08:49] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:08:49] [ERROR] Se ha generado un error al realizar la conexión con exito {"error":"SQLSTATE[HY000] [1045] Access denied for user 'cris'@'localhost' (using password: YES)","clase":"MyConeccion"}
+[2026-11-18 21:08:50] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:08:50] [INFO] Se ha creado con exito
+[2026-11-18 21:08:50] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:08:50] [ERROR] Se ha generado un error al realizar la conexión con exito {"error":"SQLSTATE[HY000] [1045] Access denied for user 'cris'@'localhost' (using password: YES)","clase":"MyConeccion"}
+[2026-11-18 21:09:06] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:09:06] [INFO] Se ha creado con exito
+[2026-11-18 21:09:06] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:09:06] [ERROR] Se ha generado un error al realizar la conexión con exito {"error":"SQLSTATE[HY000] [1045] Access denied for user 'cris'@'localhost' (using password: YES)","clase":"MyConeccion"}
+[2026-11-18 21:10:03] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:10:03] [INFO] Se ha creado con exito
+[2026-11-18 21:10:03] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:10:03] [ERROR] Se ha generado un error al realizar la conexión con exito {"error":"SQLSTATE[HY000] [1045] Access denied for user 'cris'@'localhost' (using password: YES)","clase":"MyConeccion"}
+[2026-11-18 21:10:04] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:10:04] [INFO] Se ha creado con exito
+[2026-11-18 21:10:04] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:10:04] [ERROR] Se ha generado un error al realizar la conexión con exito {"error":"SQLSTATE[HY000] [1045] Access denied for user 'cris'@'localhost' (using password: YES)","clase":"MyConeccion"}
+[2026-11-18 21:10:05] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:10:05] [INFO] Se ha creado con exito
+[2026-11-18 21:10:05] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:10:05] [ERROR] Se ha generado un error al realizar la conexión con exito {"error":"SQLSTATE[HY000] [1045] Access denied for user 'cris'@'localhost' (using password: YES)","clase":"MyConeccion"}
+[2026-11-18 21:10:06] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:10:06] [INFO] Se ha creado con exito
+[2026-11-18 21:10:06] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:10:06] [ERROR] Se ha generado un error al realizar la conexión con exito {"error":"SQLSTATE[HY000] [1045] Access denied for user 'cris'@'localhost' (using password: YES)","clase":"MyConeccion"}
+[2026-11-18 21:10:13] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:10:13] [INFO] Se ha creado con exito
+[2026-11-18 21:10:13] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:10:13] [ERROR] Se ha generado un error al realizar la conexión con exito {"error":"SQLSTATE[HY000] [1045] Access denied for user 'cris'@'localhost' (using password: YES)","clase":"MyConeccion"}
+[2026-11-18 21:10:14] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:10:14] [INFO] Se ha creado con exito
+[2026-11-18 21:10:14] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:10:14] [ERROR] Se ha generado un error al realizar la conexión con exito {"error":"SQLSTATE[HY000] [1045] Access denied for user 'cris'@'localhost' (using password: YES)","clase":"MyConeccion"}
+[2026-11-18 21:17:32] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:17:32] [INFO] Se ha creado con exito
+[2026-11-18 21:17:32] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:17:32] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-18 21:17:32] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:17:32] [INFO] Se ha creado con exito
+[2026-11-18 21:17:32] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:17:32] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-18 21:17:32] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:17:32] [INFO] Se ha creado con exito
+[2026-11-18 21:17:32] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:17:32] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-18 21:18:14] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:18:14] [INFO] Se ha creado con exito
+[2026-11-18 21:18:14] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:18:14] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-18 21:18:14] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:18:14] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:18:14] [INFO] Se ha creado con exito
+[2026-11-18 21:18:14] [INFO] Se ha creado con exito
+[2026-11-18 21:18:14] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:18:14] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:18:14] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-18 21:18:14] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-18 21:25:24] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:25:24] [INFO] Se ha creado con exito
+[2026-11-18 21:25:24] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:25:24] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-18 21:25:24] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:25:24] [INFO] Se ha creado con exito
+[2026-11-18 21:25:24] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:25:24] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:25:24] [INFO] Se ha creado con exito
+[2026-11-18 21:25:24] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-18 21:25:24] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:25:24] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-18 21:26:37] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:26:37] [INFO] Se ha creado con exito
+[2026-11-18 21:26:37] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:26:37] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-18 21:26:37] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:26:37] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:26:37] [INFO] Se ha creado con exito
+[2026-11-18 21:26:37] [INFO] Se ha creado con exito
+[2026-11-18 21:26:37] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:26:37] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:26:37] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-18 21:26:37] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-18 21:27:16] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:27:16] [INFO] Se ha creado con exito
+[2026-11-18 21:27:16] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:27:16] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-18 21:27:16] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:27:16] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:27:16] [INFO] Se ha creado con exito
+[2026-11-18 21:27:16] [INFO] Se ha creado con exito
+[2026-11-18 21:27:16] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:27:16] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:27:16] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-18 21:27:16] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-18 21:28:30] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:28:30] [INFO] Se ha creado con exito
+[2026-11-18 21:28:30] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:28:30] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-18 21:28:30] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:28:30] [INFO] Se ha creado con exito
+[2026-11-18 21:28:30] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:28:30] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:28:30] [INFO] Se ha creado con exito
+[2026-11-18 21:28:30] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-18 21:28:30] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:28:30] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-18 21:28:32] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:28:32] [INFO] Se ha creado con exito
+[2026-11-18 21:28:32] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:28:32] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-18 21:28:32] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:28:32] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:28:32] [INFO] Se ha creado con exito
+[2026-11-18 21:28:32] [INFO] Se ha creado con exito
+[2026-11-18 21:28:32] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:28:32] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:28:32] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-18 21:28:32] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-18 21:28:34] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:28:34] [INFO] Se ha creado con exito
+[2026-11-18 21:28:34] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:28:34] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-18 21:28:34] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:28:34] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:28:34] [INFO] Se ha creado con exito
+[2026-11-18 21:28:34] [INFO] Se ha creado con exito
+[2026-11-18 21:28:34] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:28:34] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:28:34] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-18 21:28:34] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-18 21:28:36] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:28:36] [INFO] Se ha creado con exito
+[2026-11-18 21:28:36] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:28:36] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-18 21:28:36] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:28:36] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:28:36] [INFO] Se ha creado con exito
+[2026-11-18 21:28:36] [INFO] Se ha creado con exito
+[2026-11-18 21:28:36] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:28:36] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:28:36] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-18 21:28:36] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-18 21:28:38] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:28:38] [INFO] Se ha creado con exito
+[2026-11-18 21:28:38] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:28:38] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-18 21:28:38] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:28:38] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:28:38] [INFO] Se ha creado con exito
+[2026-11-18 21:28:38] [INFO] Se ha creado con exito
+[2026-11-18 21:28:38] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:28:38] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:28:38] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-18 21:28:38] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-18 21:28:40] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:28:40] [INFO] Se ha creado con exito
+[2026-11-18 21:28:40] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:28:40] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-18 21:28:40] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:28:40] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:28:40] [INFO] Se ha creado con exito
+[2026-11-18 21:28:40] [INFO] Se ha creado con exito
+[2026-11-18 21:28:40] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:28:40] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:28:40] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-18 21:28:40] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-18 21:28:41] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:28:41] [INFO] Se ha creado con exito
+[2026-11-18 21:28:41] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:28:41] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-18 21:28:41] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:28:41] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:28:41] [INFO] Se ha creado con exito
+[2026-11-18 21:28:41] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:28:41] [INFO] Se ha creado con exito
+[2026-11-18 21:28:41] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:28:41] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-18 21:28:41] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-18 21:28:42] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:28:42] [INFO] Se ha creado con exito
+[2026-11-18 21:28:42] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:28:42] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-18 21:28:42] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:28:42] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:28:42] [INFO] Se ha creado con exito
+[2026-11-18 21:28:42] [INFO] Se ha creado con exito
+[2026-11-18 21:28:42] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:28:42] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:28:42] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-18 21:28:42] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-18 21:30:49] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:30:49] [INFO] Se ha creado con exito
+[2026-11-18 21:30:49] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:30:49] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-18 21:30:49] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:30:49] [INFO] Se ha creado con exito
+[2026-11-18 21:30:49] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:30:49] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-18 21:30:49] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:30:49] [INFO] Se ha creado con exito
+[2026-11-18 21:30:49] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:30:49] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-18 21:30:53] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:30:53] [INFO] Se ha creado con exito
+[2026-11-18 21:30:53] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:30:53] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-18 21:30:53] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:30:53] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:30:53] [INFO] Se ha creado con exito
+[2026-11-18 21:30:53] [INFO] Se ha creado con exito
+[2026-11-18 21:30:53] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:30:53] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:30:53] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-18 21:30:53] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-18 21:30:55] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:30:55] [INFO] Se ha creado con exito
+[2026-11-18 21:30:55] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:30:55] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-18 21:30:55] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:30:55] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:30:55] [INFO] Se ha creado con exito
+[2026-11-18 21:30:55] [INFO] Se ha creado con exito
+[2026-11-18 21:30:55] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:30:55] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:30:55] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-18 21:30:55] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-18 21:30:56] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:30:56] [INFO] Se ha creado con exito
+[2026-11-18 21:30:56] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:30:56] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-18 21:30:56] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:30:56] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:30:56] [INFO] Se ha creado con exito
+[2026-11-18 21:30:56] [INFO] Se ha creado con exito
+[2026-11-18 21:30:56] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:30:56] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:30:56] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-18 21:30:56] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-18 21:30:59] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:30:59] [INFO] Se ha creado con exito
+[2026-11-18 21:30:59] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:30:59] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-18 21:30:59] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:30:59] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:30:59] [INFO] Se ha creado con exito
+[2026-11-18 21:30:59] [INFO] Se ha creado con exito
+[2026-11-18 21:30:59] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:30:59] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:30:59] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-18 21:30:59] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-18 21:31:00] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:31:00] [INFO] Se ha creado con exito
+[2026-11-18 21:31:00] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:31:00] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-18 21:31:00] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:31:00] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:31:00] [INFO] Se ha creado con exito
+[2026-11-18 21:31:00] [INFO] Se ha creado con exito
+[2026-11-18 21:31:00] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:31:00] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:31:00] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-18 21:31:00] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-18 21:31:02] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:31:02] [INFO] Se ha creado con exito
+[2026-11-18 21:31:02] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:31:02] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-18 21:31:02] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:31:02] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:31:02] [INFO] Se ha creado con exito
+[2026-11-18 21:31:02] [INFO] Se ha creado con exito
+[2026-11-18 21:31:02] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:31:02] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:31:02] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-18 21:31:02] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-18 21:31:04] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:31:04] [INFO] Se ha creado con exito
+[2026-11-18 21:31:04] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:31:04] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-18 21:31:04] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:31:04] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:31:04] [INFO] Se ha creado con exito
+[2026-11-18 21:31:04] [INFO] Se ha creado con exito
+[2026-11-18 21:31:04] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:31:04] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:31:04] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-18 21:31:04] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-18 21:32:11] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:32:11] [INFO] Se ha creado con exito
+[2026-11-18 21:32:11] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:32:11] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-18 21:32:11] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:32:11] [INFO] Se ha creado con exito
+[2026-11-18 21:32:11] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:32:11] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:32:11] [INFO] Se ha creado con exito
+[2026-11-18 21:32:11] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:32:11] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-18 21:32:11] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-18 21:39:00] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:39:00] [INFO] Se ha creado con exito
+[2026-11-18 21:39:00] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:39:00] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-18 21:39:00] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:39:00] [INFO] Se ha creado con exito
+[2026-11-18 21:39:00] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:39:00] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-18 21:39:00] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:39:00] [INFO] Se ha creado con exito
+[2026-11-18 21:39:00] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:39:00] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-18 21:39:02] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:39:02] [INFO] Se ha creado con exito
+[2026-11-18 21:39:02] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:39:02] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-18 21:39:02] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:39:02] [INFO] Se ha creado con exito
+[2026-11-18 21:39:02] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:39:02] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:39:02] [INFO] Se ha creado con exito
+[2026-11-18 21:39:02] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:39:02] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-18 21:39:02] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-18 21:39:05] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:39:05] [INFO] Se ha creado con exito
+[2026-11-18 21:39:05] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:39:05] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-18 21:39:05] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:39:05] [INFO] Se ha creado el logger con éxito
+[2026-11-18 21:39:05] [INFO] Se ha creado con exito
+[2026-11-18 21:39:05] [INFO] Se ha creado con exito
+[2026-11-18 21:39:05] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:39:05] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 21:39:05] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-18 21:39:05] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-18 22:50:48] [INFO] Se ha creado el logger con éxito
+[2026-11-18 22:50:48] [INFO] Se ha creado con exito
+[2026-11-18 22:50:48] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 22:50:48] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-18 22:50:48] [INFO] Se ha creado el logger con éxito
+[2026-11-18 22:50:48] [INFO] Se ha creado con exito
+[2026-11-18 22:50:48] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 22:50:48] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-18 22:50:48] [INFO] Se ha creado el logger con éxito
+[2026-11-18 22:50:48] [INFO] Se ha creado con exito
+[2026-11-18 22:50:48] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 22:50:48] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-18 22:50:50] [INFO] Se ha creado el logger con éxito
+[2026-11-18 22:50:50] [INFO] Se ha creado con exito
+[2026-11-18 22:50:50] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 22:50:50] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-18 22:50:50] [INFO] Se ha creado el logger con éxito
+[2026-11-18 22:50:50] [INFO] Se ha creado con exito
+[2026-11-18 22:50:50] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 22:50:50] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-18 22:50:50] [INFO] Se ha creado el logger con éxito
+[2026-11-18 22:50:50] [INFO] Se ha creado con exito
+[2026-11-18 22:50:50] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 22:50:50] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-18 22:54:12] [INFO] Se ha creado el logger con éxito
+[2026-11-18 22:54:12] [INFO] Se ha creado con exito
+[2026-11-18 22:54:12] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 22:54:12] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-18 22:54:12] [INFO] Se ha creado el logger con éxito
+[2026-11-18 22:54:12] [INFO] Se ha creado con exito
+[2026-11-18 22:54:12] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 22:54:12] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-18 22:54:12] [INFO] Se ha creado el logger con éxito
+[2026-11-18 22:54:12] [INFO] Se ha creado con exito
+[2026-11-18 22:54:12] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-18 22:54:12] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 16:05:49] [INFO] Se ha creado el logger con éxito
+[2026-11-20 16:05:49] [INFO] Se ha creado con exito
+[2026-11-20 16:05:49] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 16:05:49] [ERROR] Se ha generado un error al realizar la conexión con exito {"error":"SQLSTATE[HY000] [1045] Access denied for user 'cris'@'localhost' (using password: YES)","clase":"MyConeccion"}
+[2026-11-20 16:05:52] [INFO] Se ha creado el logger con éxito
+[2026-11-20 16:05:52] [INFO] Se ha creado con exito
+[2026-11-20 16:05:52] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 16:05:52] [ERROR] Se ha generado un error al realizar la conexión con exito {"error":"SQLSTATE[HY000] [1045] Access denied for user 'cris'@'localhost' (using password: YES)","clase":"MyConeccion"}
+[2026-11-20 16:06:20] [INFO] Se ha creado el logger con éxito
+[2026-11-20 16:06:20] [INFO] Se ha creado con exito
+[2026-11-20 16:06:20] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 16:06:20] [ERROR] Se ha generado un error al realizar la conexión con exito {"error":"SQLSTATE[HY000] [1045] Access denied for user 'cris'@'localhost' (using password: YES)","clase":"MyConeccion"}
+[2026-11-20 16:06:21] [INFO] Se ha creado el logger con éxito
+[2026-11-20 16:06:21] [INFO] Se ha creado con exito
+[2026-11-20 16:06:21] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 16:06:21] [ERROR] Se ha generado un error al realizar la conexión con exito {"error":"SQLSTATE[HY000] [1045] Access denied for user 'cris'@'localhost' (using password: YES)","clase":"MyConeccion"}
+[2026-11-20 16:06:22] [INFO] Se ha creado el logger con éxito
+[2026-11-20 16:06:22] [INFO] Se ha creado con exito
+[2026-11-20 16:06:22] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 16:06:22] [ERROR] Se ha generado un error al realizar la conexión con exito {"error":"SQLSTATE[HY000] [1045] Access denied for user 'cris'@'localhost' (using password: YES)","clase":"MyConeccion"}
+[2026-11-20 16:06:41] [INFO] Se ha creado el logger con éxito
+[2026-11-20 16:06:41] [INFO] Se ha creado con exito
+[2026-11-20 16:06:41] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 16:06:41] [ERROR] Se ha generado un error al realizar la conexión con exito {"error":"SQLSTATE[HY000] [1045] Access denied for user 'cris'@'localhost' (using password: YES)","clase":"MyConeccion"}
+[2026-11-20 16:07:07] [INFO] Se ha creado el logger con éxito
+[2026-11-20 16:07:07] [INFO] Se ha creado con exito
+[2026-11-20 16:07:07] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 16:07:07] [ERROR] Se ha generado un error al realizar la conexión con exito {"error":"SQLSTATE[HY000] [1045] Access denied for user 'cris'@'localhost' (using password: YES)","clase":"MyConeccion"}
+[2026-11-20 16:09:50] [INFO] Se ha creado el logger con éxito
+[2026-11-20 16:09:50] [INFO] Se ha creado con exito
+[2026-11-20 16:09:50] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 16:09:50] [ERROR] Se ha generado un error al realizar la conexión con exito {"error":"SQLSTATE[HY000] [1045] Access denied for user 'cris'@'localhost' (using password: YES)","clase":"MyConeccion"}
+[2026-11-20 16:09:51] [INFO] Se ha creado el logger con éxito
+[2026-11-20 16:09:51] [INFO] Se ha creado con exito
+[2026-11-20 16:09:51] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 16:09:51] [ERROR] Se ha generado un error al realizar la conexión con exito {"error":"SQLSTATE[HY000] [1045] Access denied for user 'cris'@'localhost' (using password: YES)","clase":"MyConeccion"}
+[2026-11-20 16:11:41] [INFO] Se ha creado el logger con éxito
+[2026-11-20 16:11:41] [INFO] Se ha creado con exito
+[2026-11-20 16:11:41] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 16:11:41] [ERROR] Se ha generado un error al realizar la conexión con exito {"error":"SQLSTATE[HY000] [1045] Access denied for user 'cris'@'localhost' (using password: YES)","clase":"MyConeccion"}
+[2026-11-20 16:17:40] [INFO] Se ha creado el logger con éxito
+[2026-11-20 16:17:40] [INFO] Se ha creado con exito
+[2026-11-20 16:17:40] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 16:17:40] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 16:17:40] [INFO] Se ha creado el logger con éxito
+[2026-11-20 16:17:40] [INFO] Se ha creado con exito
+[2026-11-20 16:17:40] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 16:17:40] [INFO] Se ha creado el logger con éxito
+[2026-11-20 16:17:40] [INFO] Se ha creado con exito
+[2026-11-20 16:17:40] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 16:17:40] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 16:17:40] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 16:27:02] [INFO] Se ha creado el logger con éxito
+[2026-11-20 16:27:02] [INFO] Se ha creado con exito
+[2026-11-20 16:27:02] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 16:27:02] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 16:27:02] [INFO] Se ha creado el logger con éxito
+[2026-11-20 16:27:02] [INFO] Se ha creado con exito
+[2026-11-20 16:27:02] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 16:27:02] [INFO] Se ha creado el logger con éxito
+[2026-11-20 16:27:02] [INFO] Se ha creado con exito
+[2026-11-20 16:27:02] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 16:27:02] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 16:27:02] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 16:31:31] [INFO] Se ha creado el logger con éxito
+[2026-11-20 16:31:31] [INFO] Se ha creado con exito
+[2026-11-20 16:31:31] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 16:31:31] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 16:31:31] [INFO] Se ha creado el logger con éxito
+[2026-11-20 16:31:31] [INFO] Se ha creado con exito
+[2026-11-20 16:31:31] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 16:31:31] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 16:31:31] [INFO] Se ha creado el logger con éxito
+[2026-11-20 16:31:31] [INFO] Se ha creado con exito
+[2026-11-20 16:31:31] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 16:31:31] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 16:36:28] [INFO] Se ha creado el logger con éxito
+[2026-11-20 16:36:28] [INFO] Se ha creado con exito
+[2026-11-20 16:36:28] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 16:36:28] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 16:36:28] [INFO] Se ha creado el logger con éxito
+[2026-11-20 16:36:28] [INFO] Se ha creado con exito
+[2026-11-20 16:36:28] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 16:36:28] [INFO] Se ha creado el logger con éxito
+[2026-11-20 16:36:28] [INFO] Se ha creado con exito
+[2026-11-20 16:36:28] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 16:36:28] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 16:36:28] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 16:36:29] [INFO] Se ha creado el logger con éxito
+[2026-11-20 16:36:29] [INFO] Se ha creado con exito
+[2026-11-20 16:36:29] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 16:36:29] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 16:36:29] [INFO] Se ha creado el logger con éxito
+[2026-11-20 16:36:29] [INFO] Se ha creado el logger con éxito
+[2026-11-20 16:36:29] [INFO] Se ha creado con exito
+[2026-11-20 16:36:29] [INFO] Se ha creado con exito
+[2026-11-20 16:36:29] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 16:36:29] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 16:36:29] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 16:36:29] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 16:36:31] [INFO] Se ha creado el logger con éxito
+[2026-11-20 16:36:31] [INFO] Se ha creado con exito
+[2026-11-20 16:36:31] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 16:36:31] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 16:36:31] [INFO] Se ha creado el logger con éxito
+[2026-11-20 16:36:31] [INFO] Se ha creado el logger con éxito
+[2026-11-20 16:36:31] [INFO] Se ha creado con exito
+[2026-11-20 16:36:31] [INFO] Se ha creado con exito
+[2026-11-20 16:36:31] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 16:36:31] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 16:36:31] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 16:36:31] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 16:36:32] [INFO] Se ha creado el logger con éxito
+[2026-11-20 16:36:32] [INFO] Se ha creado con exito
+[2026-11-20 16:36:32] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 16:36:32] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 16:36:32] [INFO] Se ha creado el logger con éxito
+[2026-11-20 16:36:32] [INFO] Se ha creado el logger con éxito
+[2026-11-20 16:36:32] [INFO] Se ha creado con exito
+[2026-11-20 16:36:32] [INFO] Se ha creado con exito
+[2026-11-20 16:36:32] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 16:36:32] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 16:36:32] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 16:36:32] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 16:36:35] [INFO] Se ha creado el logger con éxito
+[2026-11-20 16:36:35] [INFO] Se ha creado con exito
+[2026-11-20 16:36:35] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 16:36:35] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 16:36:35] [INFO] Se ha creado el logger con éxito
+[2026-11-20 16:36:35] [INFO] Se ha creado el logger con éxito
+[2026-11-20 16:36:35] [INFO] Se ha creado con exito
+[2026-11-20 16:36:35] [INFO] Se ha creado con exito
+[2026-11-20 16:36:35] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 16:36:35] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 16:36:35] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 16:36:35] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 16:36:36] [INFO] Se ha creado el logger con éxito
+[2026-11-20 16:36:36] [INFO] Se ha creado con exito
+[2026-11-20 16:36:36] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 16:36:36] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 16:36:36] [INFO] Se ha creado el logger con éxito
+[2026-11-20 16:36:36] [INFO] Se ha creado el logger con éxito
+[2026-11-20 16:36:36] [INFO] Se ha creado con exito
+[2026-11-20 16:36:36] [INFO] Se ha creado con exito
+[2026-11-20 16:36:36] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 16:36:36] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 16:36:36] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 16:36:36] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 16:36:37] [INFO] Se ha creado el logger con éxito
+[2026-11-20 16:36:37] [INFO] Se ha creado con exito
+[2026-11-20 16:36:37] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 16:36:37] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 16:36:37] [INFO] Se ha creado el logger con éxito
+[2026-11-20 16:36:37] [INFO] Se ha creado el logger con éxito
+[2026-11-20 16:36:37] [INFO] Se ha creado con exito
+[2026-11-20 16:36:37] [INFO] Se ha creado con exito
+[2026-11-20 16:36:37] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 16:36:37] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 16:36:37] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 16:36:37] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 20:06:29] [INFO] Se ha creado el logger con éxito
+[2026-11-20 20:06:29] [INFO] Se ha creado con exito
+[2026-11-20 20:06:29] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 20:06:29] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 20:06:29] [INFO] Se ha creado el logger con éxito
+[2026-11-20 20:06:29] [INFO] Se ha creado con exito
+[2026-11-20 20:06:29] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 20:06:29] [INFO] Se ha creado el logger con éxito
+[2026-11-20 20:06:29] [INFO] Se ha creado con exito
+[2026-11-20 20:06:29] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 20:06:29] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 20:06:29] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 20:06:30] [INFO] Se ha creado el logger con éxito
+[2026-11-20 20:06:30] [INFO] Se ha creado con exito
+[2026-11-20 20:06:30] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 20:06:30] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 20:06:30] [INFO] Se ha creado el logger con éxito
+[2026-11-20 20:06:30] [INFO] Se ha creado el logger con éxito
+[2026-11-20 20:06:30] [INFO] Se ha creado con exito
+[2026-11-20 20:06:30] [INFO] Se ha creado con exito
+[2026-11-20 20:06:30] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 20:06:30] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 20:06:30] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 20:06:30] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 20:06:31] [INFO] Se ha creado el logger con éxito
+[2026-11-20 20:06:31] [INFO] Se ha creado con exito
+[2026-11-20 20:06:31] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 20:06:31] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 20:06:31] [INFO] Se ha creado el logger con éxito
+[2026-11-20 20:06:31] [INFO] Se ha creado el logger con éxito
+[2026-11-20 20:06:31] [INFO] Se ha creado con exito
+[2026-11-20 20:06:31] [INFO] Se ha creado con exito
+[2026-11-20 20:06:31] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 20:06:31] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 20:06:31] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 20:06:31] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 20:06:33] [INFO] Se ha creado el logger con éxito
+[2026-11-20 20:06:33] [INFO] Se ha creado con exito
+[2026-11-20 20:06:33] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 20:06:33] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 20:06:33] [INFO] Se ha creado el logger con éxito
+[2026-11-20 20:06:33] [INFO] Se ha creado el logger con éxito
+[2026-11-20 20:06:33] [INFO] Se ha creado con exito
+[2026-11-20 20:06:33] [INFO] Se ha creado con exito
+[2026-11-20 20:06:33] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 20:06:33] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 20:06:33] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 20:06:33] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 20:06:34] [INFO] Se ha creado el logger con éxito
+[2026-11-20 20:06:34] [INFO] Se ha creado con exito
+[2026-11-20 20:06:34] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 20:06:34] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 20:06:34] [INFO] Se ha creado el logger con éxito
+[2026-11-20 20:06:34] [INFO] Se ha creado el logger con éxito
+[2026-11-20 20:06:34] [INFO] Se ha creado con exito
+[2026-11-20 20:06:34] [INFO] Se ha creado con exito
+[2026-11-20 20:06:34] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 20:06:34] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 20:06:34] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 20:06:34] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 20:07:39] [INFO] Se ha creado el logger con éxito
+[2026-11-20 20:07:39] [INFO] Se ha creado con exito
+[2026-11-20 20:07:39] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 20:07:39] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 20:07:39] [INFO] Se ha creado el logger con éxito
+[2026-11-20 20:07:39] [INFO] Se ha creado el logger con éxito
+[2026-11-20 20:07:39] [INFO] Se ha creado con exito
+[2026-11-20 20:07:39] [INFO] Se ha creado con exito
+[2026-11-20 20:07:39] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 20:07:39] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 20:07:39] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 20:07:39] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 20:07:45] [INFO] Se ha creado el logger con éxito
+[2026-11-20 20:07:45] [INFO] Se ha creado con exito
+[2026-11-20 20:07:45] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 20:07:45] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 20:07:45] [INFO] Se ha creado el logger con éxito
+[2026-11-20 20:07:45] [INFO] Se ha creado el logger con éxito
+[2026-11-20 20:07:45] [INFO] Se ha creado con exito
+[2026-11-20 20:07:45] [INFO] Se ha creado con exito
+[2026-11-20 20:07:45] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 20:07:45] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 20:07:45] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 20:07:45] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 20:07:46] [INFO] Se ha creado el logger con éxito
+[2026-11-20 20:07:46] [INFO] Se ha creado con exito
+[2026-11-20 20:07:46] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 20:07:46] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 20:07:46] [INFO] Se ha creado el logger con éxito
+[2026-11-20 20:07:46] [INFO] Se ha creado el logger con éxito
+[2026-11-20 20:07:46] [INFO] Se ha creado con exito
+[2026-11-20 20:07:46] [INFO] Se ha creado con exito
+[2026-11-20 20:07:46] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 20:07:46] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 20:07:46] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 20:07:46] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 20:07:48] [INFO] Se ha creado el logger con éxito
+[2026-11-20 20:07:48] [INFO] Se ha creado con exito
+[2026-11-20 20:07:48] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 20:07:48] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 20:07:48] [INFO] Se ha creado el logger con éxito
+[2026-11-20 20:07:48] [INFO] Se ha creado el logger con éxito
+[2026-11-20 20:07:48] [INFO] Se ha creado con exito
+[2026-11-20 20:07:48] [INFO] Se ha creado con exito
+[2026-11-20 20:07:48] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 20:07:48] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 20:07:48] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 20:07:48] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 20:07:49] [INFO] Se ha creado el logger con éxito
+[2026-11-20 20:07:49] [INFO] Se ha creado con exito
+[2026-11-20 20:07:49] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 20:07:49] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 20:07:49] [INFO] Se ha creado el logger con éxito
+[2026-11-20 20:07:49] [INFO] Se ha creado el logger con éxito
+[2026-11-20 20:07:49] [INFO] Se ha creado con exito
+[2026-11-20 20:07:49] [INFO] Se ha creado con exito
+[2026-11-20 20:07:49] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 20:07:49] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 20:07:49] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 20:07:49] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 20:07:51] [INFO] Se ha creado el logger con éxito
+[2026-11-20 20:07:51] [INFO] Se ha creado con exito
+[2026-11-20 20:07:51] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 20:07:51] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 20:07:51] [INFO] Se ha creado el logger con éxito
+[2026-11-20 20:07:51] [INFO] Se ha creado el logger con éxito
+[2026-11-20 20:07:51] [INFO] Se ha creado con exito
+[2026-11-20 20:07:51] [INFO] Se ha creado con exito
+[2026-11-20 20:07:51] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 20:07:51] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 20:07:51] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 20:07:51] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 20:08:10] [INFO] Se ha creado el logger con éxito
+[2026-11-20 20:08:10] [INFO] Se ha creado con exito
+[2026-11-20 20:08:10] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 20:08:10] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 20:08:10] [ERROR] Se ha generado un error al procesar la funcion query {"error":"SQLSTATE[42S02]: Base table or view not found: 1146 Table 'pu.degree' doesn't exist","clase":"MyConeccion"}
+[2026-11-20 20:08:10] [ERROR] Se ha generado un error al procesar la funcion getAll {"error":"SQLSTATE[42S02]: Base table or view not found: 1146 Table 'pu.degree' doesn't exist","clase":"RepositoryDegree"}
+[2026-11-20 20:08:11] [INFO] Se ha creado el logger con éxito
+[2026-11-20 20:08:11] [INFO] Se ha creado con exito
+[2026-11-20 20:08:11] [INFO] Se ha creado el logger con éxito
+[2026-11-20 20:08:11] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 20:08:11] [INFO] Se ha creado con exito
+[2026-11-20 20:08:11] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 20:08:11] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 20:08:11] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 20:08:11] [INFO] Se ha creado el logger con éxito
+[2026-11-20 20:08:11] [INFO] Se ha creado con exito
+[2026-11-20 20:08:11] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 20:08:11] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 20:08:33] [INFO] Se ha creado el logger con éxito
+[2026-11-20 20:08:33] [INFO] Se ha creado con exito
+[2026-11-20 20:08:33] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 20:08:33] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 20:08:33] [INFO] Se ha creado el logger con éxito
+[2026-11-20 20:08:33] [INFO] Se ha creado con exito
+[2026-11-20 20:08:33] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 20:08:33] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 20:08:33] [INFO] Se ha creado el logger con éxito
+[2026-11-20 20:08:33] [INFO] Se ha creado el logger con éxito
+[2026-11-20 20:08:33] [INFO] Se ha creado con exito
+[2026-11-20 20:08:33] [INFO] Se ha creado con exito
+[2026-11-20 20:08:33] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 20:08:33] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 20:08:33] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 20:08:33] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 20:08:39] [INFO] Se ha creado el logger con éxito
+[2026-11-20 20:08:39] [INFO] Se ha creado con exito
+[2026-11-20 20:08:39] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 20:08:39] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 20:08:39] [INFO] Se ha creado el logger con éxito
+[2026-11-20 20:08:39] [INFO] Se ha creado el logger con éxito
+[2026-11-20 20:08:39] [INFO] Se ha creado el logger con éxito
+[2026-11-20 20:08:39] [INFO] Se ha creado con exito
+[2026-11-20 20:08:39] [INFO] Se ha creado con exito
+[2026-11-20 20:08:39] [INFO] Se ha creado con exito
+[2026-11-20 20:08:39] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 20:08:39] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 20:08:39] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 20:08:39] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 20:08:39] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 20:08:39] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 20:08:45] [INFO] Se ha creado el logger con éxito
+[2026-11-20 20:08:45] [INFO] Se ha creado con exito
+[2026-11-20 20:08:45] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 20:08:45] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 20:08:45] [INFO] Se ha creado el logger con éxito
+[2026-11-20 20:08:45] [INFO] Se ha creado con exito
+[2026-11-20 20:08:45] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 20:08:45] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 20:08:45] [ERROR] Se ha generado un error al procesar la funcion query {"error":"SQLSTATE[42S02]: Base table or view not found: 1146 Table 'pu.degree' doesn't exist","clase":"MyConeccion"}
+[2026-11-20 20:08:45] [ERROR] Se ha generado un error al procesar la funcion getAll {"error":"SQLSTATE[42S02]: Base table or view not found: 1146 Table 'pu.degree' doesn't exist","clase":"RepositoryDegree"}
+[2026-11-20 20:08:45] [INFO] Se ha creado el logger con éxito
+[2026-11-20 20:08:45] [INFO] Se ha creado el logger con éxito
+[2026-11-20 20:08:45] [INFO] Se ha creado con exito
+[2026-11-20 20:08:45] [INFO] Se ha creado el logger con éxito
+[2026-11-20 20:08:45] [INFO] Se ha creado con exito
+[2026-11-20 20:08:45] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 20:08:45] [INFO] Se ha creado con exito
+[2026-11-20 20:08:45] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 20:08:45] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 20:08:45] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 20:08:45] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 20:08:45] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 20:11:23] [INFO] Se ha creado el logger con éxito
+[2026-11-20 20:11:23] [INFO] Se ha creado con exito
+[2026-11-20 20:11:23] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 20:11:23] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 20:11:23] [INFO] Se ha creado el logger con éxito
+[2026-11-20 20:11:23] [INFO] Se ha creado con exito
+[2026-11-20 20:11:23] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 20:11:23] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 20:11:23] [INFO] Se ha creado el logger con éxito
+[2026-11-20 20:11:23] [INFO] Se ha creado con exito
+[2026-11-20 20:11:23] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 20:11:23] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 20:11:24] [INFO] Se ha creado el logger con éxito
+[2026-11-20 20:11:24] [INFO] Se ha creado con exito
+[2026-11-20 20:11:24] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 20:11:24] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 20:11:24] [INFO] Se ha creado el logger con éxito
+[2026-11-20 20:11:24] [INFO] Se ha creado el logger con éxito
+[2026-11-20 20:11:24] [INFO] Se ha creado con exito
+[2026-11-20 20:11:24] [INFO] Se ha creado con exito
+[2026-11-20 20:11:24] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 20:11:24] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 20:11:24] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 20:11:24] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 20:11:25] [INFO] Se ha creado el logger con éxito
+[2026-11-20 20:11:25] [INFO] Se ha creado con exito
+[2026-11-20 20:11:25] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 20:11:25] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 20:11:25] [INFO] Se ha creado el logger con éxito
+[2026-11-20 20:11:25] [INFO] Se ha creado el logger con éxito
+[2026-11-20 20:11:25] [INFO] Se ha creado con exito
+[2026-11-20 20:11:25] [INFO] Se ha creado con exito
+[2026-11-20 20:11:25] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 20:11:25] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 20:11:25] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 20:11:25] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 20:11:26] [INFO] Se ha creado el logger con éxito
+[2026-11-20 20:11:26] [INFO] Se ha creado con exito
+[2026-11-20 20:11:26] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 20:11:26] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 20:11:26] [INFO] Se ha creado el logger con éxito
+[2026-11-20 20:11:26] [INFO] Se ha creado el logger con éxito
+[2026-11-20 20:11:26] [INFO] Se ha creado con exito
+[2026-11-20 20:11:26] [INFO] Se ha creado con exito
+[2026-11-20 20:11:26] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 20:11:26] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 20:11:26] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 20:11:26] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 20:38:50] [INFO] Se ha creado el logger con éxito
+[2026-11-20 20:38:50] [INFO] Se ha creado con exito
+[2026-11-20 20:38:50] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 20:38:53] [ERROR] Se ha generado un error al realizar la conexión con exito {"error":"SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo failed: Host desconocido. ","clase":"MyConeccion"}
+[2026-11-20 20:40:13] [INFO] Se ha creado el logger con éxito
+[2026-11-20 20:40:13] [INFO] Se ha creado con exito
+[2026-11-20 20:40:13] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 20:40:13] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 20:42:46] [INFO] Se ha creado el logger con éxito
+[2026-11-20 20:42:46] [INFO] Se ha creado con exito
+[2026-11-20 20:42:46] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 20:42:46] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 20:43:04] [INFO] Se ha creado el logger con éxito
+[2026-11-20 20:43:04] [INFO] Se ha creado con exito
+[2026-11-20 20:43:04] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 20:43:04] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 20:43:19] [INFO] Se ha creado el logger con éxito
+[2026-11-20 20:43:19] [INFO] Se ha creado con exito
+[2026-11-20 20:43:19] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 20:43:19] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 20:46:33] [INFO] Se ha creado el logger con éxito
+[2026-11-20 20:46:33] [INFO] Se ha creado con exito
+[2026-11-20 20:46:33] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 20:46:33] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 20:46:42] [INFO] Se ha creado el logger con éxito
+[2026-11-20 20:46:42] [INFO] Se ha creado con exito
+[2026-11-20 20:46:42] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 20:46:42] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 20:46:42] [ERROR] Se ha generado un error al procesar la funcion execute {"error":"SQLSTATE[42000]: Syntax error or access violation: 1142 INSERT, DELETE command denied to user 'Gael Leal'@'localhost' for table `proyectoupemor`.`degree`","clase":"MyConeccion"}
+[2026-11-20 20:46:42] [ERROR] Se ha generado un error al procesar la funcion insert {"error":"SQLSTATE[42000]: Syntax error or access violation: 1142 INSERT, DELETE command denied to user 'Gael Leal'@'localhost' for table `proyectoupemor`.`degree`","clase":"RepositoryDegree"}
+[2026-11-20 20:46:42] [ERROR] Se ha generado un error al procesar la funcion save {"error":"SQLSTATE[42000]: Syntax error or access violation: 1142 INSERT, DELETE command denied to user 'Gael Leal'@'localhost' for table `proyectoupemor`.`degree`","clase":"ControllerDegree"}
+[2026-11-20 20:47:49] [INFO] Se ha creado el logger con éxito
+[2026-11-20 20:47:49] [INFO] Se ha creado con exito
+[2026-11-20 20:47:49] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 20:47:49] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 20:47:49] [ERROR] Se ha generado un error al procesar la funcion execute {"error":"SQLSTATE[42S02]: Base table or view not found: 1146 Table 'proyectoupemor.degree' doesn't exist","clase":"MyConeccion"}
+[2026-11-20 20:47:49] [ERROR] Se ha generado un error al procesar la funcion insert {"error":"SQLSTATE[42S02]: Base table or view not found: 1146 Table 'proyectoupemor.degree' doesn't exist","clase":"RepositoryDegree"}
+[2026-11-20 20:47:49] [ERROR] Se ha generado un error al procesar la funcion save {"error":"SQLSTATE[42S02]: Base table or view not found: 1146 Table 'proyectoupemor.degree' doesn't exist","clase":"ControllerDegree"}
+[2026-11-20 20:47:52] [INFO] Se ha creado el logger con éxito
+[2026-11-20 20:47:52] [INFO] Se ha creado con exito
+[2026-11-20 20:47:52] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 20:47:52] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 20:47:52] [ERROR] Se ha generado un error al procesar la funcion execute {"error":"SQLSTATE[42S02]: Base table or view not found: 1146 Table 'proyectoupemor.degree' doesn't exist","clase":"MyConeccion"}
+[2026-11-20 20:47:52] [ERROR] Se ha generado un error al procesar la funcion insert {"error":"SQLSTATE[42S02]: Base table or view not found: 1146 Table 'proyectoupemor.degree' doesn't exist","clase":"RepositoryDegree"}
+[2026-11-20 20:47:52] [ERROR] Se ha generado un error al procesar la funcion save {"error":"SQLSTATE[42S02]: Base table or view not found: 1146 Table 'proyectoupemor.degree' doesn't exist","clase":"ControllerDegree"}
+[2026-11-20 20:47:58] [INFO] Se ha creado el logger con éxito
+[2026-11-20 20:47:58] [INFO] Se ha creado con exito
+[2026-11-20 20:47:58] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 20:47:58] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 20:47:58] [ERROR] Se ha generado un error al procesar la funcion execute {"error":"SQLSTATE[42S02]: Base table or view not found: 1146 Table 'proyectoupemor.degree' doesn't exist","clase":"MyConeccion"}
+[2026-11-20 20:47:58] [ERROR] Se ha generado un error al procesar la funcion insert {"error":"SQLSTATE[42S02]: Base table or view not found: 1146 Table 'proyectoupemor.degree' doesn't exist","clase":"RepositoryDegree"}
+[2026-11-20 20:47:58] [ERROR] Se ha generado un error al procesar la funcion save {"error":"SQLSTATE[42S02]: Base table or view not found: 1146 Table 'proyectoupemor.degree' doesn't exist","clase":"ControllerDegree"}
+[2026-11-20 20:48:04] [INFO] Se ha creado el logger con éxito
+[2026-11-20 20:48:04] [INFO] Se ha creado con exito
+[2026-11-20 20:48:04] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 20:48:04] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 20:48:04] [ERROR] Se ha generado un error al procesar la funcion execute {"error":"SQLSTATE[42S02]: Base table or view not found: 1146 Table 'proyectoupemor.degree' doesn't exist","clase":"MyConeccion"}
+[2026-11-20 20:48:04] [ERROR] Se ha generado un error al procesar la funcion insert {"error":"SQLSTATE[42S02]: Base table or view not found: 1146 Table 'proyectoupemor.degree' doesn't exist","clase":"RepositoryDegree"}
+[2026-11-20 20:48:04] [ERROR] Se ha generado un error al procesar la funcion save {"error":"SQLSTATE[42S02]: Base table or view not found: 1146 Table 'proyectoupemor.degree' doesn't exist","clase":"ControllerDegree"}
+[2026-11-20 20:50:33] [INFO] Se ha creado el logger con éxito
+[2026-11-20 20:50:33] [INFO] Se ha creado con exito
+[2026-11-20 20:50:33] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 20:50:33] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 20:50:33] [ERROR] Se ha generado un error al procesar la funcion execute {"error":"SQLSTATE[42S02]: Base table or view not found: 1146 Table 'proyectoupemor.degree' doesn't exist","clase":"MyConeccion"}
+[2026-11-20 20:50:33] [ERROR] Se ha generado un error al procesar la funcion insert {"error":"SQLSTATE[42S02]: Base table or view not found: 1146 Table 'proyectoupemor.degree' doesn't exist","clase":"RepositoryDegree"}
+[2026-11-20 20:50:33] [ERROR] Se ha generado un error al procesar la funcion save {"error":"SQLSTATE[42S02]: Base table or view not found: 1146 Table 'proyectoupemor.degree' doesn't exist","clase":"ControllerDegree"}
+[2026-11-20 20:50:38] [INFO] Se ha creado el logger con éxito
+[2026-11-20 20:50:38] [INFO] Se ha creado con exito
+[2026-11-20 20:50:38] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 20:50:38] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 20:50:43] [INFO] Se ha creado el logger con éxito
+[2026-11-20 20:50:43] [INFO] Se ha creado con exito
+[2026-11-20 20:50:43] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 20:50:43] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 20:50:43] [ERROR] Se ha generado un error al procesar la funcion execute {"error":"SQLSTATE[42S02]: Base table or view not found: 1146 Table 'proyectoupemor.degree' doesn't exist","clase":"MyConeccion"}
+[2026-11-20 20:50:43] [ERROR] Se ha generado un error al procesar la funcion insert {"error":"SQLSTATE[42S02]: Base table or view not found: 1146 Table 'proyectoupemor.degree' doesn't exist","clase":"RepositoryDegree"}
+[2026-11-20 20:50:43] [ERROR] Se ha generado un error al procesar la funcion save {"error":"SQLSTATE[42S02]: Base table or view not found: 1146 Table 'proyectoupemor.degree' doesn't exist","clase":"ControllerDegree"}
+[2026-11-20 20:53:46] [INFO] Se ha creado el logger con éxito
+[2026-11-20 20:53:46] [INFO] Se ha creado con exito
+[2026-11-20 20:53:46] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 20:53:46] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 20:53:46] [ERROR] Se ha generado un error al procesar la funcion execute {"error":"SQLSTATE[42S22]: Column not found: 1054 Unknown column 'description' in 'field list'","clase":"MyConeccion"}
+[2026-11-20 20:53:46] [ERROR] Se ha generado un error al procesar la funcion insert {"error":"SQLSTATE[42S22]: Column not found: 1054 Unknown column 'description' in 'field list'","clase":"RepositoryDegree"}
+[2026-11-20 20:53:46] [ERROR] Se ha generado un error al procesar la funcion save {"error":"SQLSTATE[42S22]: Column not found: 1054 Unknown column 'description' in 'field list'","clase":"ControllerDegree"}
+[2026-11-20 20:58:22] [INFO] Se ha creado el logger con éxito
+[2026-11-20 20:58:22] [INFO] Se ha creado con exito
+[2026-11-20 20:58:22] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 20:58:22] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 20:58:22] [INFO] Se ha creado el logger con éxito
+[2026-11-20 20:58:22] [INFO] Se ha creado con exito
+[2026-11-20 20:58:22] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 20:58:22] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 20:58:29] [INFO] Se ha creado el logger con éxito
+[2026-11-20 20:58:29] [INFO] Se ha creado con exito
+[2026-11-20 20:58:29] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 20:58:29] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 20:58:56] [INFO] Se ha creado el logger con éxito
+[2026-11-20 20:58:56] [INFO] Se ha creado con exito
+[2026-11-20 20:58:56] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 20:58:56] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 20:58:56] [INFO] Se ha creado el logger con éxito
+[2026-11-20 20:58:56] [INFO] Se ha creado con exito
+[2026-11-20 20:58:56] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 20:58:56] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 20:59:22] [INFO] Se ha creado el logger con éxito
+[2026-11-20 20:59:22] [INFO] Se ha creado con exito
+[2026-11-20 20:59:22] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 20:59:22] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 20:59:25] [INFO] Se ha creado el logger con éxito
+[2026-11-20 20:59:25] [INFO] Se ha creado con exito
+[2026-11-20 20:59:25] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 20:59:25] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 20:59:39] [INFO] Se ha creado el logger con éxito
+[2026-11-20 20:59:39] [INFO] Se ha creado con exito
+[2026-11-20 20:59:39] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 20:59:39] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 21:00:18] [INFO] Se ha creado el logger con éxito
+[2026-11-20 21:00:18] [INFO] Se ha creado con exito
+[2026-11-20 21:00:18] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 21:00:18] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 21:00:18] [INFO] Se ha creado el logger con éxito
+[2026-11-20 21:00:18] [INFO] Se ha creado con exito
+[2026-11-20 21:00:18] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 21:00:18] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 21:00:56] [INFO] Se ha creado el logger con éxito
+[2026-11-20 21:00:56] [INFO] Se ha creado con exito
+[2026-11-20 21:00:56] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 21:00:56] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 21:01:08] [INFO] Se ha creado el logger con éxito
+[2026-11-20 21:01:08] [INFO] Se ha creado con exito
+[2026-11-20 21:01:08] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 21:01:08] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 21:01:17] [INFO] Se ha creado el logger con éxito
+[2026-11-20 21:01:17] [INFO] Se ha creado con exito
+[2026-11-20 21:01:17] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 21:01:17] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 21:01:17] [INFO] Se ha creado el logger con éxito
+[2026-11-20 21:01:17] [INFO] Se ha creado con exito
+[2026-11-20 21:01:17] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 21:01:17] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 21:01:21] [INFO] Se ha creado el logger con éxito
+[2026-11-20 21:01:21] [INFO] Se ha creado con exito
+[2026-11-20 21:01:21] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 21:01:21] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 21:01:21] [INFO] Se ha creado el logger con éxito
+[2026-11-20 21:01:21] [INFO] Se ha creado con exito
+[2026-11-20 21:01:21] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 21:01:21] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 21:01:39] [INFO] Se ha creado el logger con éxito
+[2026-11-20 21:01:39] [INFO] Se ha creado con exito
+[2026-11-20 21:01:39] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 21:01:39] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 21:04:58] [INFO] Se ha creado el logger con éxito
+[2026-11-20 21:04:58] [INFO] Se ha creado con exito
+[2026-11-20 21:04:58] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 21:04:58] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 21:05:32] [INFO] Se ha creado el logger con éxito
+[2026-11-20 21:05:32] [INFO] Se ha creado con exito
+[2026-11-20 21:05:32] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 21:05:32] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 21:05:39] [INFO] Se ha creado el logger con éxito
+[2026-11-20 21:05:39] [INFO] Se ha creado con exito
+[2026-11-20 21:05:39] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 21:05:39] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 21:05:39] [INFO] Se ha creado el logger con éxito
+[2026-11-20 21:05:39] [INFO] Se ha creado con exito
+[2026-11-20 21:05:39] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 21:05:39] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 21:05:42] [INFO] Se ha creado el logger con éxito
+[2026-11-20 21:05:42] [INFO] Se ha creado con exito
+[2026-11-20 21:05:42] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 21:05:42] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 21:05:42] [INFO] Se ha creado el logger con éxito
+[2026-11-20 21:05:42] [INFO] Se ha creado con exito
+[2026-11-20 21:05:42] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 21:05:42] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 21:08:08] [INFO] Se ha creado el logger con éxito
+[2026-11-20 21:08:08] [INFO] Se ha creado con exito
+[2026-11-20 21:08:08] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 21:08:08] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 21:08:12] [INFO] Se ha creado el logger con éxito
+[2026-11-20 21:08:12] [INFO] Se ha creado con exito
+[2026-11-20 21:08:12] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 21:08:12] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 21:08:15] [INFO] Se ha creado el logger con éxito
+[2026-11-20 21:08:15] [INFO] Se ha creado con exito
+[2026-11-20 21:08:15] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 21:08:15] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 21:08:18] [INFO] Se ha creado el logger con éxito
+[2026-11-20 21:08:18] [INFO] Se ha creado con exito
+[2026-11-20 21:08:18] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 21:08:18] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 21:08:22] [INFO] Se ha creado el logger con éxito
+[2026-11-20 21:08:22] [INFO] Se ha creado con exito
+[2026-11-20 21:08:22] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 21:08:22] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 21:08:23] [INFO] Se ha creado el logger con éxito
+[2026-11-20 21:08:23] [INFO] Se ha creado con exito
+[2026-11-20 21:08:23] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 21:08:23] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 21:08:27] [INFO] Se ha creado el logger con éxito
+[2026-11-20 21:08:27] [INFO] Se ha creado con exito
+[2026-11-20 21:08:27] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 21:08:27] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 21:08:32] [INFO] Se ha creado el logger con éxito
+[2026-11-20 21:08:32] [INFO] Se ha creado con exito
+[2026-11-20 21:08:32] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 21:08:32] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 21:08:37] [INFO] Se ha creado el logger con éxito
+[2026-11-20 21:08:37] [INFO] Se ha creado con exito
+[2026-11-20 21:08:37] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 21:08:37] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 21:09:01] [INFO] Se ha creado el logger con éxito
+[2026-11-20 21:09:01] [INFO] Se ha creado con exito
+[2026-11-20 21:09:01] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 21:09:01] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 21:09:03] [INFO] Se ha creado el logger con éxito
+[2026-11-20 21:09:03] [INFO] Se ha creado con exito
+[2026-11-20 21:09:03] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 21:09:03] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 21:09:04] [INFO] Se ha creado el logger con éxito
+[2026-11-20 21:09:04] [INFO] Se ha creado con exito
+[2026-11-20 21:09:04] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 21:09:04] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 21:09:05] [INFO] Se ha creado el logger con éxito
+[2026-11-20 21:09:05] [INFO] Se ha creado con exito
+[2026-11-20 21:09:05] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 21:09:05] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-20 21:09:06] [INFO] Se ha creado el logger con éxito
+[2026-11-20 21:09:06] [INFO] Se ha creado con exito
+[2026-11-20 21:09:06] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-20 21:09:06] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 20:40:30] [INFO] Se ha creado el logger con éxito
+[2026-11-25 20:40:30] [INFO] Se ha creado con exito
+[2026-11-25 20:40:30] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 20:40:30] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 20:40:32] [INFO] Se ha creado el logger con éxito
+[2026-11-25 20:40:32] [INFO] Se ha creado con exito
+[2026-11-25 20:40:32] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 20:40:32] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 20:40:38] [INFO] Se ha creado el logger con éxito
+[2026-11-25 20:40:38] [INFO] Se ha creado con exito
+[2026-11-25 20:40:38] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 20:40:38] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 20:40:41] [INFO] Se ha creado el logger con éxito
+[2026-11-25 20:40:41] [INFO] Se ha creado con exito
+[2026-11-25 20:40:41] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 20:40:41] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 20:40:43] [INFO] Se ha creado el logger con éxito
+[2026-11-25 20:40:43] [INFO] Se ha creado con exito
+[2026-11-25 20:40:43] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 20:40:43] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 20:40:44] [INFO] Se ha creado el logger con éxito
+[2026-11-25 20:40:44] [INFO] Se ha creado con exito
+[2026-11-25 20:40:44] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 20:40:44] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 20:40:46] [INFO] Se ha creado el logger con éxito
+[2026-11-25 20:40:46] [INFO] Se ha creado con exito
+[2026-11-25 20:40:46] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 20:40:46] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 20:40:50] [INFO] Se ha creado el logger con éxito
+[2026-11-25 20:40:50] [INFO] Se ha creado con exito
+[2026-11-25 20:40:50] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 20:40:50] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 20:40:52] [INFO] Se ha creado el logger con éxito
+[2026-11-25 20:40:52] [INFO] Se ha creado con exito
+[2026-11-25 20:40:52] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 20:40:52] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 20:41:00] [INFO] Se ha creado el logger con éxito
+[2026-11-25 20:41:00] [INFO] Se ha creado con exito
+[2026-11-25 20:41:00] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 20:41:00] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 20:41:00] [INFO] Se ha creado el logger con éxito
+[2026-11-25 20:41:00] [INFO] Se ha creado con exito
+[2026-11-25 20:41:00] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 20:41:00] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 20:41:08] [INFO] Se ha creado el logger con éxito
+[2026-11-25 20:41:08] [INFO] Se ha creado con exito
+[2026-11-25 20:41:08] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 20:41:08] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 20:41:08] [INFO] Se ha creado el logger con éxito
+[2026-11-25 20:41:08] [INFO] Se ha creado con exito
+[2026-11-25 20:41:08] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 20:41:08] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 20:41:14] [INFO] Se ha creado el logger con éxito
+[2026-11-25 20:41:14] [INFO] Se ha creado con exito
+[2026-11-25 20:41:14] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 20:41:14] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 20:41:16] [INFO] Se ha creado el logger con éxito
+[2026-11-25 20:41:16] [INFO] Se ha creado con exito
+[2026-11-25 20:41:16] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 20:41:16] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 21:08:59] [INFO] Se ha creado el logger con éxito
+[2026-11-25 21:08:59] [INFO] Se ha creado con exito
+[2026-11-25 21:08:59] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 21:08:59] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 21:09:10] [INFO] Se ha creado el logger con éxito
+[2026-11-25 21:09:10] [INFO] Se ha creado con exito
+[2026-11-25 21:09:10] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 21:09:10] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 21:14:07] [INFO] Se ha creado el logger con éxito
+[2026-11-25 21:14:07] [INFO] Se ha creado con exito
+[2026-11-25 21:14:07] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 21:14:07] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 21:14:38] [INFO] Se ha creado el logger con éxito
+[2026-11-25 21:14:38] [INFO] Se ha creado con exito
+[2026-11-25 21:14:38] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 21:14:38] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 21:14:41] [INFO] Se ha creado el logger con éxito
+[2026-11-25 21:14:41] [INFO] Se ha creado con exito
+[2026-11-25 21:14:41] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 21:14:41] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 21:28:06] [INFO] Se ha creado el logger con éxito
+[2026-11-25 21:28:06] [INFO] Se ha creado con exito
+[2026-11-25 21:28:06] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 21:28:06] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 21:37:33] [INFO] Se ha creado el logger con éxito
+[2026-11-25 21:37:33] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 21:37:33] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 21:40:08] [INFO] Se ha creado el logger con éxito
+[2026-11-25 21:40:08] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 21:40:08] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 21:40:36] [INFO] Se ha creado el logger con éxito
+[2026-11-25 21:40:36] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 21:40:36] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 21:59:43] [INFO] Se ha creado el logger con éxito
+[2026-11-25 21:59:43] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 21:59:43] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 21:59:43] [INFO] Se ha creado el logger con éxito
+[2026-11-25 21:59:43] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 21:59:43] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 21:59:47] [INFO] Se ha creado el logger con éxito
+[2026-11-25 21:59:47] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 21:59:47] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 21:59:47] [INFO] Se ha creado el logger con éxito
+[2026-11-25 21:59:47] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 21:59:47] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 21:59:49] [INFO] Se ha creado el logger con éxito
+[2026-11-25 21:59:49] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 21:59:49] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 21:59:49] [INFO] Se ha creado el logger con éxito
+[2026-11-25 21:59:49] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 21:59:49] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:00:05] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:00:05] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:00:05] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:00:05] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:00:05] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:00:05] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:00:06] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:00:06] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:00:06] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:00:06] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:00:06] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:00:06] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:01:21] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:01:21] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:01:21] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:01:21] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:01:21] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:01:21] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:01:22] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:01:22] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:01:22] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:01:22] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:01:22] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:01:22] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:04:58] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:04:58] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:04:58] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:04:58] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:04:58] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:04:58] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:10:07] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:10:07] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:10:07] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:10:07] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:10:07] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:10:07] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:10:15] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:10:15] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:10:15] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:10:15] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:10:15] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:10:15] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:10:15] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:10:15] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:10:15] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:10:21] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:10:21] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:10:21] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:10:22] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:10:22] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:10:22] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:10:27] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:10:27] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:10:27] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:10:27] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:10:27] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:10:27] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:10:52] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:10:52] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:10:52] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:10:52] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:10:52] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:10:52] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:10:53] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:10:53] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:10:53] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:11:29] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:11:29] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:11:29] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:11:29] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:11:29] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:11:29] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:11:31] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:11:31] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:11:31] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:11:31] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:11:31] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:11:31] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:11:33] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:11:33] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:11:33] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:11:33] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:11:33] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:11:33] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:11:36] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:11:36] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:11:36] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:11:36] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:11:36] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:11:36] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:11:36] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:11:36] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:11:36] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:11:38] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:11:38] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:11:38] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:11:38] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:11:38] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:11:38] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:15:23] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:15:23] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:15:23] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:15:23] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:15:23] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:15:23] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:15:29] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:15:29] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:15:29] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:15:29] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:15:29] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:15:29] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:15:32] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:15:32] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:15:32] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:15:32] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:15:32] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:15:32] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:15:35] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:15:35] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:15:35] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:15:35] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:15:35] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:15:35] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:15:37] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:15:37] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:15:37] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:15:37] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:15:37] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:15:37] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:15:38] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:15:38] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:15:38] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:15:40] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:15:40] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:15:40] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:15:40] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:15:40] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:15:40] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:15:40] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:15:40] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:15:40] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:15:42] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:15:42] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:15:42] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:15:42] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:15:42] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:15:42] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:15:42] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:15:42] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:15:42] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:15:44] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:15:44] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:15:44] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:15:44] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:15:44] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:15:44] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:15:52] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:15:52] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:15:52] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:15:52] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:15:52] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:15:52] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:15:57] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:15:57] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:15:57] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:15:57] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:15:57] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:15:57] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:15:59] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:15:59] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:15:59] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:15:59] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:15:59] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:15:59] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:15:59] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:15:59] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:15:59] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:16:00] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:16:00] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:16:00] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:16:01] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:16:01] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:16:01] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:16:01] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:16:01] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:16:01] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:16:03] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:16:03] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:16:03] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:16:03] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:16:03] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:16:03] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:16:04] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:16:04] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:16:04] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:16:04] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:16:04] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:16:04] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:16:06] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:16:06] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:16:06] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:16:06] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:16:06] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:16:06] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:16:09] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:16:09] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:16:09] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:16:09] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:16:09] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:16:09] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:21:50] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:21:50] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:21:50] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:21:50] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:21:50] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:21:50] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:25:37] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:25:37] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:25:37] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:25:37] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:25:37] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:25:37] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:25:58] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:25:58] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:25:58] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:25:58] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:25:58] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:25:58] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:26:01] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:26:01] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:26:01] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:26:01] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:26:01] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:26:01] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:26:03] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:26:03] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:26:03] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:26:03] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:26:03] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:26:03] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:26:05] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:26:05] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:26:05] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:26:05] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:26:05] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:26:05] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:26:07] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:26:07] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:26:07] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:26:07] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:26:07] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:26:07] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:26:11] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:26:11] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:26:11] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:26:11] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:26:11] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:26:11] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:26:11] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:26:11] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:26:11] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:26:14] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:26:14] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:26:14] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:26:14] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:26:14] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:26:14] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:26:18] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:26:18] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:26:18] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:26:18] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:26:18] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:26:18] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:26:18] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:26:18] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:26:18] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:28:57] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:28:57] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:28:57] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:28:57] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:28:57] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:28:57] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:28:58] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:28:58] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:28:58] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:28:58] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:28:58] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:28:58] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:28:59] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:28:59] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:28:59] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:28:59] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:28:59] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:28:59] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:29:01] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:29:01] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:29:01] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:29:01] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:29:01] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:29:01] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:29:02] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:29:02] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:29:02] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:29:02] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:29:02] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:29:02] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:29:04] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:29:04] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:29:04] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:29:04] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:29:04] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:29:04] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:29:05] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:29:05] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:29:05] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-25 22:29:05] [INFO] Se ha creado el logger con éxito
+[2026-11-25 22:29:05] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-25 22:29:05] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
