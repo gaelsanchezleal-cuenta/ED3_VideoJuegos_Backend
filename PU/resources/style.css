@@ -293,12 +293,40 @@ a {
 }
 
 .site-footer {
-    color: #d6d8e6;
-    background: #17192b;
+    color: #eef1ff;
+    background: #111426;
 }
 
 .site-footer a {
-    color: var(--game-accent);
+    color: #00d4ff;
+}
+
+.site-footer .footer-accent,
+.site-footer .footer-link {
+    color: #00d4ff;
+}
+
+.site-footer .footer-link:hover,
+.site-footer .footer-link:focus {
+    color: #7c3aed;
+}
+
+.footer-contact-card {
+    background: rgba(124, 58, 237, 0.1);
+    border-color: rgba(0, 212, 255, 0.3) !important;
+}
+
+.footer-submit {
+    color: #111426;
+    background: #00d4ff;
+    border-color: #00d4ff;
+}
+
+.footer-submit:hover,
+.footer-submit:focus {
+    color: #fff;
+    background: #7c3aed;
+    border-color: #7c3aed;
 }
 
 @media (max-width: 575.98px) {

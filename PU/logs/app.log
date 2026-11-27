@@ -1505,3 +1505,11 @@
 [2026-11-25 22:29:05] [INFO] Se ha creado el logger con éxito
 [2026-11-25 22:29:05] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
 [2026-11-25 22:29:05] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-27 20:39:45] [INFO] Se ha creado el logger con éxito
+[2026-11-27 20:39:45] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-27 20:39:45] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
+[2026-11-27 20:39:45] [ERROR] Se ha generado un error al procesar la funcion query {"error":"SQLSTATE[42S02]: Base table or view not found: 1146 Table 'proyectoupemor.videogame' doesn't exist","clase":"MyConeccion"}
+[2026-11-27 20:39:45] [ERROR] Se ha generado un error al procesar la funcion getAll {"error":"SQLSTATE[42S02]: Base table or view not found: 1146 Table 'proyectoupemor.videogame' doesn't exist","clase":"RepositoryVideogame"}
+[2026-11-27 20:40:27] [INFO] Se ha creado el logger con éxito
+[2026-11-27 20:40:27] [INFO] Se inicia proceso de creación de conexión {"clase":"MyConeccion"}
+[2026-11-27 20:40:27] [INFO] Se ha generado con exito la conexión a la base de datos {"clase":"MyConeccion"}
